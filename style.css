@@ -1,0 +1,21 @@
+.calc-bg {
+    background-color: #0075F2 !important;
+}
+
+.btn-custom {
+    background-color: #F7F200 !important;
+    color: black !important;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-calc {
+    transition: all 0.1s ease-in-out;
+}
+
+.btn-calc:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
